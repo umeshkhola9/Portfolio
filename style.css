@@ -10,3 +10,246 @@
 @media(max-width:680px){html{scroll-padding-top:70px}.site-header{height:70px;width:calc(100% - 40px)}.brand-label{font-size:8px}.menu-toggle{display:flex;width:42px;height:42px;border:1px solid var(--line);background:transparent;align-items:center;justify-content:center;flex-direction:column;gap:6px;cursor:pointer}.menu-toggle span{width:17px;height:1px;background:var(--ink);transition:transform .2s}.menu-toggle[aria-expanded="true"] span:first-child{transform:translateY(3.5px) rotate(45deg)}.menu-toggle[aria-expanded="true"] span:last-child{transform:translateY(-3.5px) rotate(-45deg)}.site-nav{position:absolute;top:69px;left:-20px;right:-20px;background:var(--paper);border-bottom:1px solid var(--line);padding:12px 20px 20px;display:none;flex-direction:column;align-items:stretch;gap:0}.site-nav.open{display:flex}.site-nav a{padding:13px 3px;border-bottom:1px solid var(--line);font-size:12px}.site-nav .nav-contact{margin-top:12px;text-align:center;border:0}.hero{width:calc(100% - 40px);display:flex;flex-direction:column;align-items:stretch;gap:40px;padding:62px 0 82px;min-height:unset}.hero-copy{padding:0}.eyebrow{font-size:8px;gap:8px}.hero h1{font-size:clamp(54px,13vw,76px);margin:28px 0 20px}.hero-intro{font-size:14px;max-width:500px}.hero-buttons{margin-top:27px;gap:20px;flex-wrap:wrap}.button{min-height:47px;padding:0 16px;gap:17px}.hero-footnote{margin-top:35px}.hero-visual{width:min(82%,360px);align-self:center;margin:0 10px 0 0}.portrait-wrap{height:390px}.orbit-note{width:85px;height:85px;right:-24px;top:28px;font-size:8px}.orbit-star{font-size:22px}.hero-stamp{width:56px;height:56px;font-size:18px}.hero-bottom{bottom:20px;font-size:7px;gap:8px}.hero-bottom span:nth-child(2){display:none}.section-pad{padding:78px 22px}.about-layout{grid-template-columns:1fr;gap:28px;margin-top:35px}.about h2,.section-heading-row h2{font-size:clamp(42px,11vw,58px)}.large-copy{font-size:21px}.fact-strip{margin-top:50px;gap:12px}.fact-strip>div{align-items:flex-start;flex-direction:column;gap:5px}.fact-label{font-size:11px}.section-heading-row{display:block;margin:35px 0}.section-heading-row>p{margin-top:20px;max-width:420px}.skill-item{grid-template-columns:30px 1fr 25px;gap:10px;padding:22px 2px}.skill-item h3{font-size:17px}.skill-item p{font-size:11px;line-height:1.7}.skill-symbol{font-size:22px}.tools-note{align-items:flex-start;flex-direction:column;gap:12px;line-height:1.8}.timeline{margin:0}.timeline-entry{grid-template-columns:48px 14px 1fr;gap:10px;padding-bottom:28px}.timeline-entry:not(:last-child):after{left:65px}.timeline-year{font-size:14px}.timeline-detail h3{font-size:17px}.timeline-detail p{font-size:11px}.resume-callout{margin:40px 0 0;padding:23px 20px;align-items:flex-start;flex-direction:column}.resume-callout h3{font-size:21px}.contact-layout{grid-template-columns:1fr;gap:50px;margin-top:38px}.contact h2{font-size:clamp(56px,13vw,76px)}.contact-intro{font-size:12px}.contact-side{max-width:440px}.contact-bottom{margin-top:65px;font-size:8px}footer{width:calc(100% - 40px);min-height:75px;gap:12px;flex-wrap:wrap}footer>span{font-size:7px}footer>span:last-child{display:none}}
 @media(max-width:370px){.hero h1{font-size:51px}.portrait-wrap{height:330px}.hero-bottom{font-size:6px}.fact-label{font-size:10px}.contact h2{font-size:53px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* Readability pass: make small labels and supporting text comfortably legible. */
+.brand-label{font-size:11px;color:#4f554b}
+.site-nav a{font-size:13px}
+.eyebrow{font-size:13px;color:#454b42;letter-spacing:.055em}
+.hero-footnote{font-size:12px;color:#555b50;line-height:1.6}
+.hero-bottom{font-size:11px;color:#555b50}
+.section-kicker{font-size:13px;color:#4f554b}
+.fact-number,.skill-count{font-size:12px}
+.skill-item p{font-size:14px;line-height:1.7}
+.section-heading-row>p{font-size:15px;line-height:1.8}
+.tools-note{font-size:13px;line-height:1.7}
+.tools-note-label{font-size:11px}
+.timeline-type{font-size:11px}
+.timeline-detail p{font-size:14px;line-height:1.7}
+.callout-kicker{font-size:11px}
+.resume-callout p{font-size:13px;line-height:1.65}
+.contact-intro{font-size:15px;line-height:1.8}
+.contact-side-label,.availability{font-size:11px}
+.contact-side>a{font-size:16px}
+.contact-bottom{font-size:11px}
+footer{font-size:10px}
+.portrait-index{font-size:11px}
+.orbit-note{font-size:11px}
+
+@media(max-width:680px){
+  .brand-label{font-size:10px}
+  .eyebrow{font-size:12px;line-height:1.6;flex-wrap:wrap}
+  .hero-footnote{font-size:12px;margin-top:30px}
+  .hero-bottom{font-size:10px;line-height:1.5}
+  .section-kicker{font-size:12px;line-height:1.6}
+  .skill-item p{font-size:13px;line-height:1.7}
+  .skill-count{font-size:12px}
+  .section-heading-row>p{font-size:14px}
+  .tools-note{font-size:13px}
+  .timeline-type{font-size:10px}
+  .timeline-detail p{font-size:13px}
+  .contact-intro{font-size:14px}
+  .contact-side-label,.availability{font-size:11px}
+  .contact-side>a{font-size:15px}
+  .contact-bottom{font-size:10px;line-height:1.7;gap:12px;flex-wrap:wrap}
+  footer{font-size:9px}
+  .orbit-note{font-size:10px}
+}
+@media(max-width:370px){
+  .eyebrow{font-size:11px}
+  .hero-bottom{font-size:9px}
+}
+
+/* Final legibility and polish pass */
+:root{
+  --orange:#b94f30;
+  --muted:#555b52;
+}
+body{font-size:16px;line-height:1.7}
+.brand-label{font-size:12px;color:#454b42;letter-spacing:.08em}
+.site-nav a{font-size:14px;color:#41473f}
+.site-nav .nav-contact{font-size:14px}
+.eyebrow{font-size:14px;line-height:1.7;color:#3f463d;letter-spacing:.045em;gap:12px}
+.eyebrow-dot{flex:0 0 8px}
+.eyebrow-line{width:30px;flex:0 0 30px}
+.hero-footnote{font-size:14px;line-height:1.6;color:#454b42;letter-spacing:.08em}
+.hero-bottom{font-size:12px;line-height:1.6;color:#4d534a}
+.section-kicker{font-size:14px;line-height:1.6;color:#41473f;letter-spacing:.075em}
+.fact-number,.skill-count{font-size:13px}
+.fact-label{font-size:14px}
+.large-copy{font-size:26px;line-height:1.45}
+.about-text>p:not(.large-copy){font-size:16px;line-height:1.85}
+.under-link,.text-link{font-size:14px}
+.button{font-size:14px}
+.section-heading-row>p{font-size:16px;line-height:1.8}
+.skill-item{padding-top:29px;padding-bottom:29px}
+.skill-item h3{font-size:22px}
+.skill-item p{font-size:15px;line-height:1.8}
+.skill-symbol{font-size:34px}
+.tools-note{font-size:14px;line-height:1.8}
+.tools-note-label{font-size:12px}
+.timeline-year{font-size:20px}
+.timeline-type{font-size:12px}
+.timeline-detail h3{font-size:23px}
+.timeline-detail p{font-size:15px;line-height:1.8}
+.result-tag{font-size:12px}
+.callout-kicker{font-size:12px}
+.resume-callout h3{font-size:25px}
+.resume-callout p{font-size:14px;line-height:1.7}
+.contact-intro{font-size:16px;line-height:1.85}
+.email-link{font-size:clamp(17px,2vw,23px)}
+.contact-side-label,.availability{font-size:12px}
+.contact-side>a{font-size:17px}
+.contact-bottom{font-size:12px;line-height:1.7}
+footer{font-size:11px;line-height:1.6;color:#555b52}
+.portrait-index{font-size:12px}
+.orbit-note{font-size:12px}
+
+@media(max-width:680px){
+  .brand-label{font-size:11px}
+  .site-nav a{font-size:15px}
+  .eyebrow{font-size:13px;gap:9px;line-height:1.75;max-width:100%}
+  .eyebrow-line{width:18px;flex-basis:18px}
+  .hero-footnote{font-size:13px;margin-top:30px}
+  .hero-bottom{font-size:11px;line-height:1.7}
+  .section-kicker{font-size:13px;line-height:1.7}
+  .large-copy{font-size:23px;line-height:1.5}
+  .about-text>p:not(.large-copy){font-size:15px;line-height:1.8}
+  .fact-label{font-size:12px;line-height:1.5}
+  .section-heading-row>p{font-size:15px;line-height:1.8}
+  .skill-item{padding-top:23px;padding-bottom:23px}
+  .skill-item h3{font-size:18px;line-height:1.4}
+  .skill-item p{font-size:14px;line-height:1.75}
+  .skill-count{font-size:12px}
+  .tools-note{font-size:13px;line-height:1.8}
+  .tools-note-label{font-size:11px}
+  .timeline-year{font-size:16px}
+  .timeline-type{font-size:11px}
+  .timeline-detail h3{font-size:18px;line-height:1.4}
+  .timeline-detail p{font-size:14px;line-height:1.75}
+  .result-tag{font-size:11px}
+  .callout-kicker{font-size:11px}
+  .resume-callout h3{font-size:22px}
+  .resume-callout p{font-size:13px;line-height:1.7}
+  .contact-intro{font-size:15px;line-height:1.8}
+  .contact-side-label,.availability{font-size:11px}
+  .contact-side>a{font-size:16px}
+  .contact-bottom{font-size:11px;line-height:1.8}
+  footer{font-size:10px;line-height:1.7}
+  .portrait-index{font-size:11px}
+  .orbit-note{font-size:10px}
+}
+@media(max-width:370px){
+  .eyebrow{font-size:12px}
+  .hero-bottom{font-size:10px}
+  .section-kicker{font-size:12px}
+  .skill-item p{font-size:13px}
+}
+
+/* Responsive typography upgrade — consistent readability on desktop, tablet and mobile */
+:root{font-size:16px}
+body{font-size:17px;line-height:1.75}
+.brand-label{font-size:14px;line-height:1.5}
+.site-nav a,.site-nav .nav-contact{font-size:15px}
+.eyebrow{font-size:clamp(15px,1.15vw,17px);line-height:1.7;gap:13px;letter-spacing:.045em}
+.hero-intro{font-size:clamp(17px,1.25vw,18px);line-height:1.85}
+.hero-footnote{font-size:clamp(15px,1.1vw,16px);line-height:1.7}
+.hero-bottom{font-size:clamp(13px,.95vw,15px);line-height:1.7}
+.portrait-index{font-size:13px}
+.orbit-note{font-size:13px;line-height:1.45}
+.section-kicker{font-size:clamp(15px,1.1vw,16px);line-height:1.7}
+.fact-number,.skill-count{font-size:14px}
+.fact-label{font-size:15px}
+.large-copy{font-size:clamp(26px,2vw,29px);line-height:1.5}
+.about-text>p:not(.large-copy){font-size:17px;line-height:1.9}
+.section-heading-row>p{font-size:17px;line-height:1.85}
+.skill-item h3{font-size:23px}
+.skill-item p{font-size:16px;line-height:1.8}
+.tools-note{font-size:15px;line-height:1.8}
+.tools-note-label{font-size:13px}
+.timeline-year{font-size:21px}
+.timeline-type{font-size:13px}
+.timeline-detail h3{font-size:24px}
+.timeline-detail p{font-size:16px;line-height:1.8}
+.result-tag,.callout-kicker{font-size:13px}
+.resume-callout h3{font-size:26px}
+.resume-callout p{font-size:15px;line-height:1.75}
+.contact-intro{font-size:17px;line-height:1.85}
+.contact-side-label,.availability{font-size:13px}
+.contact-side>a{font-size:18px}
+.contact-bottom{font-size:13px;line-height:1.8}
+footer{font-size:13px;line-height:1.7}
+
+/* Tablet: retain generous type without crowding the two-column layout */
+@media (min-width:681px) and (max-width:1100px){
+  .site-header,.hero,footer{width:calc(100% - 56px)}
+  .site-nav{gap:24px}
+  .brand-label{font-size:13px}
+  .eyebrow{font-size:16px;flex-wrap:wrap;row-gap:5px}
+  .hero-footnote{font-size:15px}
+  .hero-bottom{font-size:13px;gap:14px}
+  .section-kicker{font-size:15px}
+  .section-pad{padding:100px 36px}
+  .skill-item p,.timeline-detail p{font-size:15px}
+  .contact-bottom{font-size:12px}
+}
+
+/* Mobile: keep every supporting label comfortably readable */
+@media (max-width:680px){
+  body{font-size:16px}
+  .brand-label{font-size:12px}
+  .site-nav a{font-size:16px}
+  .eyebrow{font-size:14px;line-height:1.8;gap:8px}
+  .hero-intro{font-size:16px;line-height:1.8}
+  .hero-footnote{font-size:14px;line-height:1.8}
+  .hero-bottom{font-size:12px;line-height:1.8}
+  .section-kicker{font-size:14px;line-height:1.8}
+  .large-copy{font-size:24px;line-height:1.5}
+  .about-text>p:not(.large-copy),.section-heading-row>p{font-size:16px;line-height:1.8}
+  .fact-number,.skill-count{font-size:13px}
+  .fact-label{font-size:13px}
+  .skill-item h3{font-size:19px;line-height:1.45}
+  .skill-item p{font-size:14px;line-height:1.8}
+  .tools-note{font-size:14px;line-height:1.8}
+  .timeline-year{font-size:16px}
+  .timeline-type{font-size:12px}
+  .timeline-detail h3{font-size:19px;line-height:1.45}
+  .timeline-detail p{font-size:14px;line-height:1.8}
+  .contact-intro{font-size:16px;line-height:1.8}
+  .contact-side-label,.availability{font-size:12px}
+  .contact-side>a{font-size:16px}
+  .contact-bottom{font-size:11px;line-height:1.8}
+  footer{font-size:11px;line-height:1.8}
+  .portrait-index{font-size:12px}
+  .orbit-note{font-size:11px}
+}
+@media (max-width:370px){
+  .eyebrow{font-size:13px}
+  .hero-bottom{font-size:11px}
+  .section-kicker{font-size:13px}
+}
+
+
+/* Accessible hero typewriter effect */
+.typing-text{
+  display:inline-block;
+  min-height:1.08em;
+  white-space:nowrap;
+  vertical-align:baseline;
+  flex:none;
+}
+.typing-text::after{
+  content:"";
+  display:inline-block;
+  width:2px;
+  height:.78em;
+  margin-left:.09em;
+  background:currentColor;
+  vertical-align:-.02em;
+  animation:typing-caret 850ms steps(1,end) infinite;
+}
+@keyframes typing-caret{
+  50%{opacity:0}
+}
+@media(prefers-reduced-motion:reduce){
+  .typing-text::after{display:none;animation:none}
+}
